@@ -36,8 +36,8 @@ Clicking on Forgot Password Button, an email is sent to the user for resetting h
 2. ## **Sign Up Screen**
 
 ### `Design`
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Sign Up Screen.jpeg" width="200" height="395"><br>
-[Sign Up Screen](../blob/master/ChatApp/SignUpScreen.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Sign%20Up%20Screen.jpeg" width="200" height="395"><br>
+[Sign Up Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Sign%20Up%20Screen.jpeg)
 
 As shown in the above screenshot, this is the Sign up page where the user can add or create his or her own account.
 
@@ -79,8 +79,8 @@ clicking on <img src="https://raw.githubusercontent.com/monesa-git/Advanced-Andr
 3. ## **ChatRoomList Screen**
 
 ### `Design`
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomList.jpeg" width="200" height="395"><br>
-[ChatRooms](../blob/master/ChatApp/ChatRoomList.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomList.jpeg" width="200" height="395"><br>
+[ChatRooms](.https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomList.jpeg)
 
 As shown in the above screenshot link, there is a Create Chat Room Button and a Recycler view for the Chat Room List
 
@@ -88,8 +88,8 @@ As shown in the above screenshot link, there is a Create Chat Room Button and a 
 
 Create Chat Room Button opens a new activity "Create ChatRoom" as shown in the below screenshot link. Here the user can enter the name of the new chat room and click on create. Once the users click on the create it will validate if the same chatroom is present in the firebase. If the same chat room name present in the firebase then it will throw an alert box asking for the user to change the name and then create it.
 
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/Create Chat Room.jpeg" width="200" height="395"><br>
-[Create New Chat Room](C../blob/master/ChatApp/CreateChatRoom.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Create%20Chat%20Room.jpeg" width="200" height="395"><br>
+[Create New Chat Room](https://github.com/monesa-git/RideChatApp/blob/master/Images/Create%20Chat%20Room.jpeg)
 
 2. Recycler view for ChatRoom List
 
@@ -111,8 +111,8 @@ We have used Google Firestore as our Database. The name of our project in the Fi
 
 Once the user clicks on Create in the Chat Room Create Activity, the Chat Room Name gets saved as a document under the collection ChatRoomList. The below screenshot shows the details of the collection and the documents in the Firebase.
 
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/ChatRoomFirestore.png" width="400" height="395"><br>
-[ChatRoomFirestore](../blob/master/ChatApp/ChatRoomFirestore.png) 
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomFirestore.png" width="400" height="395"><br>
+[ChatRoomFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomFirestore.png) 
 
 For Current Online Users
 
@@ -127,8 +127,8 @@ The current users will be saved in the above format. Once a user leaves the chat
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatroomCar.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatroomCar.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomMessages.jpeg" width="200" height="395"><br>
+[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/ChatRoomMessages.jpeg)
 
 As shown in the above screenshot link, this section is for the users to see the messages, post a message, and see who is currently online and also like a message.
 
@@ -157,8 +157,8 @@ We have used Google Firestore as our Database. The name of our project in the Fi
 
 As mentioned above the messages are stored in the Messages collection with a document ID that comprises userid + messagetime. We have followed this approach because we need to track how many users have liked the message and update the field accordingly. ChatMessageDetails class is used for saving all the details related to the messages. The below screenshot displays the details of the collection and the documents and the fields associated with it.
 
-<img src="https://github.com/monesa-git/Advanced-Android-Projects/blob/master/ChatApp/MessageDetailsFirestore.png" width="600" height="395"><br>
-[ChatRoomMessagesFirestore](../blob/master/ChatApp/MessageDetailsFirestore.png)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/MessageDetailsFirestore.png" width="600" height="395"><br>
+[ChatRoomMessagesFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/MessageDetailsFirestore.png)
 
 
 5. ## **Request Ride Activity**
