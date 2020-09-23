@@ -165,22 +165,22 @@ As mentioned above the messages are stored in the Messages collection with a doc
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderrreques.jpeg" width="200" height="395"><br>
+[Request Ride](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderrreques.jpeg)
 
 As shown in the above screenshot link, this screen is for the users to request a ride.
 
 ### `Implementation`
 
 1. Once the user clicks on the car icon in the chatroom page the user will be directed to the request ride activity. Here
-> * The user can enter the from and to location using google autocomplete feature.
-> * Clicking on the send ride request will send a request all the users(drivers) present in the chatroom activity.
+> * The user can enter the from and to a location using the google autocomplete feature.
+> * Clicking on the send ride request will send a request to all the users(drivers) present in the chatroom activity.
 > * A listener is implemented for the collection Request Rides where the drivers in the chatroom are constantly listening.
 > * After 30 seconds the drivers who have accepted the request will be listed in the driver list activity.
 > * Once a user requests a ride a requested ride collection will be created as explained in the data design part and the ride status in the collection will be REQUESTED. The drivers in the chatroom activity will be listening for the REQUESTED status and they would be automatically redirected to the driver maps activity.
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[Current Viewers](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/listofdrivers.jpeg" width="200" height="395"><br>
+[Drivers list](https://github.com/monesa-git/RideChatApp/blob/master/Images/listofdrivers.jpeg)
 
 ### `Data Design`
 
@@ -195,28 +195,24 @@ As mentioned above the requested rides are stored in the Requested rides users c
 
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png" width="600" height="395"><br>
-[ChatRoomMessagesFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
+[Request Ride design](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
 
 6. ## **Driver Maps Activity**
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/polylinedriver.jpeg" width="200" height="395"><br>
+[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/polylinedriver.jpeg)
 
 As shown in the above screenshot link, this screen is for the users to request a ride.
 
 ### `Implementation`
 
-1. Once the user clicks on the car icon in the chatroom page the user will be directed to the request ride activity. Here
-> * The user can enter the from and to location using google autocomplete feature.
-> * Clicking on the send ride request will send a request all the users(drivers) present in the chatroom activity.
-> * A listener is implemented for the collection Request Rides where the drivers in the chatroom are constantly listening.
-> * After 30 seconds the drivers who have accepted the request will be listed in the driver list activity.
-> * Once a user requests a ride a requested ride collection will be created as explained in the data design part and the ride status in the collection will be REQUESTED. The drivers in the chatroom activity will be listening for the REQUESTED status and they would be automatically redirected to the driver maps activity.
-
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[Current Viewers](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+1. This screen will be displayed for all the users present in the same chatroom as that of the riders.
+> * Driver can see his own location, rider location, and the drop location in the map.
+> * The name of the rider and the from and two location information are displayed in the screen.
+> * Driver can select yes to accept the ride. Once the driver selects yes he will be waiting for 30 seconds to get a response from the rider. If he gets a response then the ride will start. If no then the ride is rejected and the driver goes bact to the chatroom Activity.
+> * If the Driver selects no, the driver will get added to the list of cancelled drivers and he will no longer get the same request.
 
 ### `Data Design`
 
@@ -231,28 +227,23 @@ As mentioned above the requested rides are stored in the Requested rides users c
 
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png" width="600" height="395"><br>
-[ChatRoomMessagesFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
+[Request Rides design](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
 
 7. ## **Ride Activty**
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/rideriderdriver.jpeg" width="200" height="395"><br>
+[Ride Activity](https://github.com/monesa-git/RideChatApp/blob/master/Images/rideriderdriver.jpeg)
 
-As shown in the above screenshot link, this screen is for the users to request a ride.
+As shown in the above screenshot link, this screen is for the users when they are in riding.
 
 ### `Implementation`
 
-1. Once the user clicks on the car icon in the chatroom page the user will be directed to the request ride activity. Here
-> * The user can enter the from and to location using google autocomplete feature.
-> * Clicking on the send ride request will send a request all the users(drivers) present in the chatroom activity.
-> * A listener is implemented for the collection Request Rides where the drivers in the chatroom are constantly listening.
-> * After 30 seconds the drivers who have accepted the request will be listed in the driver list activity.
-> * Once a user requests a ride a requested ride collection will be created as explained in the data design part and the ride status in the collection will be REQUESTED. The drivers in the chatroom activity will be listening for the REQUESTED status and they would be automatically redirected to the driver maps activity.
-
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[Current Viewers](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+1. Once the rider and the driver are confirmed after getting the driver location the ride will start. Both the driver and the rider will be in this activity.
+> * The driver location is constantly updated on the map. Both the rider and the driver can see the driver's updated location.
+> * If the rider or driver presses the back button then the ride will get cancelled and it will get deleted from the firebase.
+> * If the ride is successfully completed then the ride is added to the previous rides and both the rider and the driver will be moved back to the chatroom.
 
 ### `Data Design`
 
@@ -263,49 +254,40 @@ We have used Google Firestore as our Database. The name of our project in the Fi
 `Document : (requested user id)`
 
 
-As mentioned above the requested rides are stored in the Requested rides users collection with a document ID that comprises usersId. Each requested ride user will have the rider id, rider location, driver id, driver location, drivers list(who has accepted the riders request), drop off location (their lat and long values), pick up location(their lat and long values), ride status, riderName, toLocation, fromLocation
+As mentioned above the requested rides are stored in the Requested rides users collection with a document ID that comprises usersId. Each requested ride user will have the rider id, rider location, driver id, driver location, drivers list(who has accepted the riders request), drop off location (their lat and long values), pick up location(their lat and long values), ride status, riderName, toLocation, fromLocation. The driver location are constantly updated here in the driver location field in the firebase.
 
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png" width="600" height="395"><br>
-[ChatRoomMessagesFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
+[Request Rides Design](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
 
 8. ## **Previous rides**
 
 ### `Design`
 
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[ChatRoomMessages](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Previousrides.jpeg" width="200" height="395"><br>
+[Previous Rides](https://github.com/monesa-git/RideChatApp/blob/master/Images/Previousrides.jpeg)
 
 As shown in the above screenshot link, this screen is for the users to request a ride.
 
 ### `Implementation`
 
-1. Once the user clicks on the car icon in the chatroom page the user will be directed to the request ride activity. Here
-> * The user can enter the from and to location using google autocomplete feature.
-> * Clicking on the send ride request will send a request all the users(drivers) present in the chatroom activity.
-> * A listener is implemented for the collection Request Rides where the drivers in the chatroom are constantly listening.
-> * After 30 seconds the drivers who have accepted the request will be listed in the driver list activity.
-> * Once a user requests a ride a requested ride collection will be created as explained in the data design part and the ride status in the collection will be REQUESTED. The drivers in the chatroom activity will be listening for the REQUESTED status and they would be automatically redirected to the driver maps activity.
-
-<img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg" width="200" height="395"><br>
-[Current Viewers](https://github.com/monesa-git/RideChatApp/blob/master/Images/riderreques.jpeg)
+1. Once the ride is completed then the ride will be deleted from the Request Rides and it will be saved in the previous ride history in the firebase.
 
 ### `Data Design`
 
 We have used Google Firestore as our Database. The name of our project in the Firestore is ChatApp.
 `Collection : ChatRoomList`
-`Document : (ChatRoomName)`
-`Collection : Requested Rides`
-`Document : (requested user id)`
-
-
-As mentioned above the requested rides are stored in the Requested rides users collection with a document ID that comprises usersId. Each requested ride user will have the rider id, rider location, driver id, driver location, drivers list(who has accepted the riders request), drop off location (their lat and long values), pick up location(their lat and long values), ride status, riderName, toLocation, fromLocation
+`Document : Users`
+`Collection : (User Id)`
+`Document : Previous Rides`
+`Collection : (Rider Id)`
+`Document : Ride Information`
 
 
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png" width="600" height="395"><br>
 [ChatRoomMessagesFirestore](https://github.com/monesa-git/RideChatApp/blob/master/Images/reqridedesign.png)
 
-5. ## **Users**
+9. ## **Users**
 
 ### `Design`
 
@@ -317,7 +299,7 @@ As mentioned above the requested rides are stored in the Requested rides users c
 - on clicking any of the user name app will show information of that user.
 
 
-6. ## **My Profile**
+10. ## **My Profile**
 
 ### `Design`
 
@@ -335,12 +317,12 @@ As mentioned above the requested rides are stored in the Requested rides users c
 - on clicking edit profile the app will update values in `Firebase Realtime Database`.
 - If a user also changes the profile image, the app will get the new bitmap of the profile image and store in `Firebase Storage`. After storing the image the app will get a downloadable URL of that image and add it to the `Firebase Realtime Database`.
 
-7. ## **External Links**
+11. ## **External Links**
 **_Source code_**
-https://github.com/monesa-git/Advanced-Android-Projects/tree/master/ChatApp
+https://github.com/monesa-git/RideChatApp/tree/master/ChatApp
 
 **_Youtube Video_**
-https://youtu.be/5qNh-Ms-AqI
+https://youtu.be/bzClHdsjpP0
 
 **_User experience Design Link_**
-https://xd.adobe.com/view/241d0e96-73fb-42da-9b98-be81c5b8c99f-714e/
+https://xd.adobe.com/view/b96d9cdf-95eb-4a2f-b4fb-54a85718c986-ec3e/
