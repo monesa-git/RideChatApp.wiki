@@ -4,7 +4,7 @@
 
 ### `Design`
 <img src="https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg" width="200" height="395"><br>
-[Login Screen](../blob/master/Images/LoginScreen.jpeg)
+[Login Screen](https://github.com/monesa-git/RideChatApp/blob/master/Images/Login%20Screen.jpeg)
 
 As shown in the above screenshot, this is the login page where the user can login to his or her chatrooms.
 
